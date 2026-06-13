@@ -66,6 +66,16 @@ keymap('t', '<C-l>', '<C-\\><C-N><C-w>l', opts)
 keymap('i', '<C-j>', '<Down>', opts)
 keymap('i', '<C-k>', '<Up>', opts)
 
+-- Shift+Tab to de-indent when not in a snippet
+vim.keymap.set('i', '<S-Tab>', function()
+  local ls = require 'luasnip'
+  if ls.jumpable(-1) then
+    ls.jump(-1)
+  else
+    vim.cmd 'normal! <<'
+  end
+end, { silent = true })
+
 -- Quick exit insert mode
 keymap('i', 'jk', '<ESC>', opts)
 keymap('i', 'kj', '<ESC>', opts)
