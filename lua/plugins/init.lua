@@ -33,6 +33,9 @@ local M = {
   -- require 'plugins.ai.codecompanion',
   --
 
+  { import = 'plugins.framework' },
+  -- require 'plugins.openscad',
+
   { import = 'plugins.utils' },
   -- -- Utility plugins
   -- require 'plugins.utils.snacks',

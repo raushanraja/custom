@@ -235,6 +235,12 @@ return {
             },
           },
         },
+        openscad_lsp = {
+          cmd = { "openscad-lsp", "--stdio" },
+          filetypes = { "openscad" },
+          root_markers = { ".git" },
+          single_file_support = true,
+        },
       }
 
       -- Ensure the servers and tools above are installed
